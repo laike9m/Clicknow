@@ -3,6 +3,17 @@
     <channel>
         <title>Clicknow</title>
         <item>
+            <title>1.22.4</title>
+            <pubDate>Sun, 29 Nov 2026 13:24:39 -0800</pubDate>
+            <sparkle:version>1.22.4</sparkle:version>
+            <sparkle:shortVersionString>1.22.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/laike9m/Clicknow/releases/download/1.22.4/Clicknow-1.22.4.dmg" length="8834552" type="application/octet-stream" sparkle:edSignature="rxYXI3geaRkGN+DkMbzE1E2cic+j9br3nJQscgCfqJNhroTW1HAZ76mnzf+TlIKfbISA84nZ5saPcO5n+gmQBA=="/>
+            <description><![CDATA[
+              - Improved AI web search and added a "Searching Web..." loading indicator.
+            ]]></description>
+        </item>
+        <item>
             <title>1.22.3</title>
             <pubDate>Sat, 21 Nov 2026 12:12:17 -0800</pubDate>
             <sparkle:version>1.22.3</sparkle:version>
@@ -44,17 +55,6 @@
             <enclosure url="https://github.com/laike9m/Clicknow/releases/download/1.22/Clicknow-1.22.dmg" length="8867544" type="application/octet-stream" sparkle:edSignature="a8axUHHKUQo3fYQBdRHSQ5sjOUMZf6WpmVrr+eXpRghGjB0JJImmEJ79n8VRgPDTaB8Ul34ICqDvDXN2i8m+AQ=="/>
             <description><![CDATA[
               - Fixed broken AI search and improved its response speed.
-            ]]></description>
-        </item>
-        <item>
-            <title>1.21.3</title>
-            <pubDate>Tue, 06 Oct 2026 13:45:28 -0700</pubDate>
-            <sparkle:version>1.21.3</sparkle:version>
-            <sparkle:shortVersionString>1.21.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/laike9m/Clicknow/releases/download/1.21.3/Clicknow-1.21.3.dmg" length="8859346" type="application/octet-stream" sparkle:edSignature="k5I7ZsKN+NWSMsbFgSfXgtG0FOtCf3/abQt2Zp5Fu79g87jMRuDYU4aI48i2lJ5RT7uSJFRt1xTACSa8gr+ACA=="/>
-            <description><![CDATA[
-              - Fixed a bug that caused Clicknow to not function in Microsoft Word.
             ]]></description>
         </item>
         <item>
