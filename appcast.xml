@@ -3,6 +3,18 @@
     <channel>
         <title>Clicknow</title>
         <item>
+            <title>1.22.5</title>
+            <pubDate>Sun, 20 Dec 2026 23:29:04 -0800</pubDate>
+            <sparkle:version>1.22.5</sparkle:version>
+            <sparkle:shortVersionString>1.22.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/laike9m/Clicknow/releases/download/1.22.5/Clicknow-1.22.5.dmg" length="7108763" type="application/octet-stream" sparkle:edSignature="qD4hdOoo8NvjfTiEXYfZm769xywZCOt+cmLdACHpNbrfInMT9SNyLDrunvINhVVoNvMWxlOd37QyMepnHLkOBQ=="/>
+            <description><![CDATA[
+              - Automatically ignore selected canvas/drawing shapes in apps like Figma, tldraw, Excalidraw, Miro, Keynote, and Freeform to prevent accidental popups.
+              - Added support for excluding specific browser URLs (by domain, path prefix, or wildcard) in Settings or with one click from the menu bar.
+            ]]></description>
+        </item>
+        <item>
             <title>1.22.4</title>
             <pubDate>Sun, 29 Nov 2026 13:24:39 -0800</pubDate>
             <sparkle:version>1.22.4</sparkle:version>
@@ -44,17 +56,6 @@
             <enclosure url="https://github.com/laike9m/Clicknow/releases/download/1.22.1/Clicknow-1.22.1.dmg" length="8868916" type="application/octet-stream" sparkle:edSignature="oQITRsJAxtc2oDvbWQi9hy5HwMbqVdj9aUCgAspEJot6A6EQw6oMg8mDyEZ2ZnElle1j4OPP6wfm129kAPcMCg=="/>
             <description><![CDATA[
               - Fixed a bug in AI search
-            ]]></description>
-        </item>
-        <item>
-            <title>1.22</title>
-            <pubDate>Sat, 10 Oct 2026 15:21:16 -0700</pubDate>
-            <sparkle:version>1.22</sparkle:version>
-            <sparkle:shortVersionString>1.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/laike9m/Clicknow/releases/download/1.22/Clicknow-1.22.dmg" length="8867544" type="application/octet-stream" sparkle:edSignature="a8axUHHKUQo3fYQBdRHSQ5sjOUMZf6WpmVrr+eXpRghGjB0JJImmEJ79n8VRgPDTaB8Ul34ICqDvDXN2i8m+AQ=="/>
-            <description><![CDATA[
-              - Fixed broken AI search and improved its response speed.
             ]]></description>
         </item>
         <item>
